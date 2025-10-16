@@ -18,7 +18,7 @@ public class ClassOneTest extends BaseClass {
 
 	@Test(groups = "reg")
 	public void thirdScenarioTest() {
-
+System.out.println("===============================================================================================================================");
 		System.out.println("thirdScenarioTest");
 	}
 
